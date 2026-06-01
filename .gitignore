@@ -1,0 +1,4 @@
+.env
+.access_token
+/.venv
+/__pycache__/
